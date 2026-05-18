@@ -1,0 +1,4 @@
+.env
+fix-admin-pass.php
+database/reseed.php
+vendor/

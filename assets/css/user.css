@@ -1,0 +1,28 @@
+/* Student Portal Layout */
+.student-header {
+  background: #1e293b; color: #fff;
+  padding: 14px 24px; display: flex; align-items: center; justify-content: space-between;
+}
+.student-header .brand { font-size: 16px; font-weight: 700; color: #fff; }
+.student-header .brand span { color: #818cf8; }
+.student-header nav a {
+  color: #94a3b8; font-size: 14px; font-weight: 500;
+  margin-left: 20px; text-decoration: none;
+}
+.student-header nav a:hover, .student-header nav a.active { color: #fff; }
+
+.student-body { max-width: 960px; margin: 0 auto; padding: 24px 16px; }
+
+/* Class card */
+.class-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+.class-card { background: #fff; border: 1px solid #e2e8f0; border-radius: 8px; padding: 20px; }
+.class-card h3 { font-size: 16px; font-weight: 600; margin-bottom: 6px; }
+.class-card .fee { font-size: 22px; font-weight: 700; color: #4f46e5; margin: 10px 0; }
+.class-card .meta { font-size: 13px; color: #64748b; margin-bottom: 14px; }
+
+/* Installment table in student view */
+.install-row { display: flex; align-items: center; justify-content: space-between;
+               padding: 12px 0; border-bottom: 1px solid #f1f5f9; }
+.install-row:last-child { border-bottom: none; }
+.install-row .label { font-weight: 500; }
+.install-row .amt   { font-weight: 700; color: #4f46e5; }

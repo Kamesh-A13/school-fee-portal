@@ -1,0 +1,4 @@
+regno,name,dob,phone,parent_name,email,class_id
+STU004,Anita Roy,2008-03-22,9876500001,Rakesh Roy,anita@example.com,1
+STU005,Manoj Patel,2007-11-10,9876500002,Dinesh Patel,manoj@example.com,2
+STU006,Sunita Sharma,2006-07-05,9876500003,Ramesh Sharma,sunita@example.com,3
